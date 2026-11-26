@@ -18,6 +18,8 @@ Connect Claude Code, Codex, or another compatible assistant to KilatBot through 
 
 KilatBot is built in Kota Bogor, Indonesia, by **PT Kilat Inovasi Cerdas**, founded by **Azmi Muwahid**. [About the company](https://kilat.host/about) · [Service status](https://kilat.host/status) · [Contact and support](https://kilat.host/contact)
 
+KilatBot plans to move to **kilatbot.com**. Until then, use [kilat.host](https://kilat.host) for the product and documentation.
+
 **Website:** [kilat.host](https://kilat.host) · **Email:** [support@kilat.host](mailto:support@kilat.host)
 
 [X](https://x.com/kilatbot) · [Threads](https://www.threads.com/@kilatbot) · [LinkedIn](https://www.linkedin.com/company/kilatbot/)
