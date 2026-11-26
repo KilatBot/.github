@@ -1,4 +1,6 @@
-# <img src="https://avatars.githubusercontent.com/u/342527517?s=96" alt="" width="42" height="42"> KilatBot
+<img src="https://avatars.githubusercontent.com/u/342527517?s=160" alt="KilatBot" width="64" height="64">
+
+# KilatBot
 
 **AI agents you shape to your business.** Give your agent one job and the files it needs. Talk to it in your browser or on Telegram.
 
