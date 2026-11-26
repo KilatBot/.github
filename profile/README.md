@@ -1,14 +1,16 @@
-# KilatBot
+# <img src="https://avatars.githubusercontent.com/u/342527517?s=96" alt="" width="42" height="42"> KilatBot
 
-AI agents you shape to your business. Give an agent a job, the files it needs, and instructions for what a good result looks like. Talk to it in your browser or on Telegram.
+**AI agents you shape to your business.** Give your agent one job and the files it needs. Talk to it in your browser or on Telegram.
+
+[Create your first agent ⚡](https://kilat.host/docs/quickstart) · [Panduan Bahasa Indonesia](https://kilat.host/id/docs/quickstart) · [Plans and pricing](https://kilat.host/pricing)
 
 ## What you can do
 
-- **Prepare a daily sales report.** Give the Operations Reporter a CSV and a reporting date. Check its totals against the file before scheduling the next report.
-- **Plan a week of content.** Give the Social Media Planner your product notes. Choose the topics, review the captions, and post them yourself.
-- **Build a website.** Ask the Coder to build a landing page. Check the private preview on your phone before publishing it.
+- 📊 **From sales CSV to daily report.** Give the Operations Reporter a file and a reporting date. Check the totals before scheduling tomorrow’s report.
+- 🗓️ **From product notes to a week of posts.** Pick topics with the Social Media Planner, review its draft captions, and post them yourself.
+- 🛠️ **From a brief to a landing page.** Tell the Coder what you want visitors to do. Preview the page on your phone before publishing it.
 
-[Create your first agent](https://kilat.host/docs/quickstart) · [Read the guide in Bahasa Indonesia](https://kilat.host/id/docs/quickstart) · [See plans and pricing](https://kilat.host/pricing)
+<a href="https://kilat.host/docs/quickstart"><picture><source media="(prefers-color-scheme: dark)" srcset="https://kilat.host/assets/landing/templates-dark-81c78b67.png"><img src="https://kilat.host/assets/landing/templates-light-c312455f.png" alt="KilatBot’s agent template picker, where you choose a job for your agent" width="760"></picture></a>
 
 ## For developers
 
